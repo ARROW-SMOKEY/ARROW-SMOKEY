@@ -1,0 +1,123 @@
+<svg width="860" height="410" viewBox="0 0 860 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient lewego kafelka (Warm Cream -> Latte) -->
+    <linearGradient id="aboutGrad" x1="0" y1="0" x2="420" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF9F5"/>
+      <stop offset="100%" stop-color="#F1E4D4"/>
+    </linearGradient>
+
+    <!-- Gradient prawego kafelka (Soft Sage -> Matcha Mist) -->
+    <linearGradient id="stackGrad" x1="440" y1="0" x2="860" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6F9F5"/>
+      <stop offset="100%" stop-color="#E4EDE2"/>
+    </linearGradient>
+
+    <!-- Gradienty pigułek -->
+    <linearGradient id="badgeEspresso" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E342C"/>
+      <stop offset="100%" stop-color="#665649"/>
+    </linearGradient>
+    <linearGradient id="badgeSage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#566B52"/>
+      <stop offset="100%" stop-color="#799174"/>
+    </linearGradient>
+    <linearGradient id="badgeLatte" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#786657"/>
+      <stop offset="100%" stop-color="#9E8B7A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEWY KAFELEK: About & Current Focus -->
+  <rect x="2" y="2" width="418" height="406" rx="26" fill="url(#aboutGrad)" stroke="#E2D3C1" stroke-width="1.5"/>
+
+  <text x="32" y="46" fill="#2E2620" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold">
+    ✦  About &amp; Current Focus
+  </text>
+  <line x1="32" y1="63" x2="388" y2="63" stroke="#E2D3C1" stroke-width="1"/>
+
+  <text x="32" y="96" fill="#3D3229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    🎓  Studying
+  </text>
+  <text x="58" y="117" fill="#5E5044" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    Data Science &amp; AI at the University of Silesia
+  </text>
+
+  <text x="32" y="156" fill="#3D3229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    🔭  Working on
+  </text>
+  <text x="58" y="177" fill="#5E5044" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14">
+    well... who knows? 😉
+  </text>
+
+  <text x="32" y="216" fill="#3D3229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    🌱  Learning
+  </text>
+  <text x="58" y="237" fill="#5E5044" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    Python, intelligent systems, big data, Oracle SQL
+  </text>
+  <text x="58" y="257" fill="#5E5044" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    — and the mindset of successful people ✨
+  </text>
+
+  <text x="32" y="296" fill="#3D3229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    🧠  Interests
+  </text>
+  <text x="58" y="317" fill="#5E5044" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    Intelligent Systems · Big Data · Data &amp; AI
+  </text>
+
+  <text x="211" y="378" text-anchor="middle" fill="#8C7A68" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12">
+    "how you do anything is how you do everything"
+  </text>
+
+  <!-- PRAWY KAFELEK: Tech Stack & Environment -->
+  <rect x="440" y="2" width="418" height="406" rx="26" fill="url(#stackGrad)" stroke="#D1DDD0" stroke-width="1.5"/>
+
+  <text x="470" y="46" fill="#253024" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="bold">
+    ✦  Tech Stack &amp; Environment
+  </text>
+  <line x1="470" y1="63" x2="826" y2="63" stroke="#D1DDD0" stroke-width="1"/>
+
+  <!-- Sekcja 1 -->
+  <text x="470" y="94" fill="#637561" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">
+    LANGUAGES &amp; DATABASES
+  </text>
+  <rect x="470" y="106" width="94" height="32" rx="16" fill="url(#badgeEspresso)"/>
+  <text x="517" y="126" text-anchor="middle" fill="#FAF6F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python</text>
+
+  <rect x="574" y="106" width="74" height="32" rx="16" fill="url(#badgeEspresso)"/>
+  <text x="611" y="126" text-anchor="middle" fill="#FAF6F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">SQL</text>
+
+  <rect x="658" y="106" width="118" height="32" rx="16" fill="url(#badgeEspresso)"/>
+  <text x="717" y="126" text-anchor="middle" fill="#FAF6F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Oracle SQL</text>
+
+  <!-- Sekcja 2 -->
+  <text x="470" y="176" fill="#637561" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">
+    OS &amp; VIRTUALIZATION
+  </text>
+  <rect x="470" y="188" width="94" height="32" rx="16" fill="url(#badgeSage)"/>
+  <text x="517" y="208" text-anchor="middle" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">macOS</text>
+
+  <rect x="574" y="188" width="82" height="32" rx="16" fill="url(#badgeSage)"/>
+  <text x="615" y="208" text-anchor="middle" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Linux</text>
+
+  <rect x="666" y="188" width="154" height="32" rx="16" fill="url(#badgeSage)"/>
+  <text x="743" y="208" text-anchor="middle" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Oracle VirtualBox</text>
+
+  <!-- Sekcja 3 -->
+  <text x="470" y="258" fill="#637561" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.5">
+    TOOLS &amp; WORKFLOW
+  </text>
+  <rect x="470" y="270" width="70" height="32" rx="16" fill="url(#badgeLatte)"/>
+  <text x="505" y="290" text-anchor="middle" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Git</text>
+
+  <rect x="550" y="270" width="92" height="32" rx="16" fill="url(#badgeLatte)"/>
+  <text x="596" y="290" text-anchor="middle" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">GitHub</text>
+
+  <rect x="652" y="270" width="102" height="32" rx="16" fill="url(#badgeLatte)"/>
+  <text x="703" y="290" text-anchor="middle" fill="#FAF8F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">VS Code</text>
+
+  <text x="649" y="378" text-anchor="middle" fill="#637561" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.5">
+    BUILD  ·  EXPERIMENT  ·  LEARN
+  </text>
+</svg>
